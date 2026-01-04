@@ -114,6 +114,8 @@ alias gco="git checkout"
 alias gl="git log --oneline --graph --decorate"
 alias rm="trash"
 eval "$(zoxide init zsh)"
+alias ls="lsd --group-directories-first"
+alias ll="lsd -lah --group-directories-first"
 
 # Created by `pipx` on 2026-01-04 13:57:34
 export PATH="$PATH:/Users/hassan/.local/bin"
