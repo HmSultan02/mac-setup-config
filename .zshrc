@@ -127,3 +127,6 @@ fastfetch
 # Aliases for convenience
 alias mac-update="brew update && brew upgrade"
 alias battery-limit="battery charge 85"
+
+[ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
+eval $(thefuck --alias)
