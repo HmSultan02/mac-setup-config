@@ -117,3 +117,9 @@ eval "$(zoxide init zsh)"
 export PATH="$PATH:/Users/hassan/.local/bin"
 # Start battery watchdog in background (if not already running)
 pgrep -f "battery_watchdog.sh" > /dev/null || nohup ~/.battery_watchdog.sh >/dev/null 2>&1 &
+# Display system specs on startup
+fastfetch
+
+# Aliases for convenience
+alias mac-update="brew update && brew upgrade"
+alias battery-limit="battery charge 85"
