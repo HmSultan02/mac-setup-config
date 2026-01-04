@@ -103,8 +103,10 @@ source $ZSH/oh-my-zsh.sh
 # alias zshconfig="mate ~/.zshrc"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
 # Paste your shortcuts back at the end of the file
-alias ls="eza --icons --git"
-alias ll="eza -lah --icons --git"
+alias ls="lsd"
+alias ll="lsd -lah"
+alias tree="lsd --tree"
+alias du="dust"
 alias cat="bat"
 alias gs="git status"
 alias gb="git branch"
